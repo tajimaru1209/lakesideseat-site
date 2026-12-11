@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lakeside Seat — help and privacy</title>
+<meta name="description" content="Lakeside Seat tells you which side of the train to sit on for the best views on 38 scenic railway lines across Europe.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --paper:#F4EFE3; --card:#FCF9F1; --ink:#1F1F1C; --dim:#615C52; --green:#1F4D3B; --brass:#B88F3D; --line:#CDC2AD; }
+  * { box-sizing:border-box; }
+  body { margin:0; color:var(--ink); background:var(--paper); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  header { background:linear-gradient(#24564A, #10291F); color:#F6EFE0; border-bottom:4px solid var(--brass); }
+  .wrap { max-width:680px; margin:0 auto; padding:0 20px; }
+  header .wrap { padding-top:52px; padding-bottom:40px; }
+  h1, h2 { font-family:"New York", ui-serif, Georgia, serif; font-weight:600; line-height:1.15; }
+  h1 { font-size:44px; margin:20px 0 10px; }
+  h2 { font-size:25px; margin:0 0 12px; }
+  .lede { color:rgba(246,239,224,.78); font-size:19px; margin:0; }
+  .icon { width:88px; height:88px; border-radius:20px; box-shadow:0 10px 30px rgba(0,0,0,.4); }
+  main { padding-bottom:70px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px; margin-top:22px; }
+  .eyebrow { text-transform:uppercase; letter-spacing:.16em; font-size:12px; font-weight:600; color:var(--green); margin-bottom:6px; }
+  ol, ul { padding-left:22px; margin:0; } li { margin:6px 0; }
+  dt { font-weight:600; margin-top:14px; } dd { margin:4px 0 0; color:var(--dim); }
+  a { color:var(--green); }
+  .small { font-size:14px; color:var(--dim); }
+  @media (max-width:480px) { h1 { font-size:36px; } header .wrap { padding-top:36px; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img class="icon" src="icon.png" alt="">
+  <h1>Lakeside Seat</h1>
+  <p class="lede">Which side of the train for the view? Lakes, coast, rivers, glaciers and mountains, worked out for 38 scenic railway lines across Europe.</p>
+</div></header>
+<main class="wrap">
+  <section>
+    <div class="eyebrow">How it works</div>
+    <h2>Pick a line, pick a direction</h2>
+    <ol>
+      <li><strong>Best seat.</strong> Choose a route and the direction you are travelling. The app says left, right or either, and names the view that decides it.</li>
+      <li><strong>Stretch by stretch.</strong> On long lines the best side can change. Each part of the trip between major stations gets its own answer.</li>
+      <li><strong>Reversals.</strong> Where a train changes direction on the way, the app tells you, so you know your window will swap sides.</li>
+      <li><strong>Ride mode.</strong> On board, ride mode follows your position and shows what is in each window and which view is coming up next.</li>
+    </ol>
+  </section>
+
+  <section>
+    <div class="eyebrow">Help</div>
+    <h2>Questions</h2>
+    <dl>
+      <dt>What do left and right mean?</dt>
+      <dd>Left and right as you sit facing the direction of travel when the train leaves your first station. If the train reverses later, the app tells you where.</dd>
+      <dt>How is the answer worked out?</dt>
+      <dd>Each line is traced along the real track using OpenStreetMap data. Every 100 metres the app checks which lakes, coastline, rivers, glaciers and mountains are on each side, and uses terrain height data to drop views hidden behind hills. Tunnels are left out.</dd>
+      <dt>The view was on the other side. Why?</dt>
+      <dd>Trees, buildings, cuttings, weather and diversions can change what you see, and some trains take a different track for part of the way. Please email us with the route, direction and place, and we will check it.</dd>
+      <dt>Does ride mode need a connection?</dt>
+      <dd>No. Route data is stored in the app, and ride mode uses your phone's location only while it is open. The map background may need a connection to load.</dd>
+      <dt>Is this an official railway app?</dt>
+      <dd>No. Lakeside Seat is independent and is not affiliated with any railway company. It does not show timetables or sell tickets.</dd>
+      <dt>Can you add my favourite line?</dt>
+      <dd>Suggestions are welcome. Email us the line and the two end stations.</dd>
+      <dt>Contact</dt>
+      <dd>Email <a href="mailto:tajimaru1209@gmail.com">tajimaru1209@gmail.com</a>. We usually reply within a few days.</dd>
+    </dl>
+  </section>
+
+  <section id="privacy">
+    <div class="eyebrow">Privacy policy</div>
+    <h2>Your location stays on your phone</h2>
+    <ul>
+      <li>Lakeside Seat does not collect, store or share any personal data.</li>
+      <li>Ride mode asks for your location while the app is in use. It is used on your device to find your place on the route and is never sent anywhere or saved.</li>
+      <li>There are no accounts, no adverts, no analytics and no tracking.</li>
+      <li>Purchases are handled by Apple through the App Store. We do not receive your payment details.</li>
+      <li>The map background is provided by Apple Maps, which is covered by Apple's privacy policy.</li>
+    </ul>
+    <p class="small" style="margin-bottom:0">Last updated 11 December 2026. Questions about privacy: <a href="mailto:tajimaru1209@gmail.com">tajimaru1209@gmail.com</a>.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">Data</div>
+    <p class="small" style="margin:0">Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, available under the Open Database Licence. Terrain: Copernicus DEM GLO-90 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA.</p>
+  </section>
+</main>
+</body>
+</html>
